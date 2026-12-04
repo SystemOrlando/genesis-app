@@ -13,7 +13,9 @@ se usan sin modificarlos y su código fuente está en crates.io y en sus reposit
 
 GÉNESIS puede instalar o abrir estos programas, que se bajan de sus sitios oficiales bajo sus propias licencias y **no viajan**
 dentro del instalador: OpenCode, Claude Code, Codex CLI, Gemini CLI, LocalAI (y los modelos que se elijan, cada uno con la
-licencia de su autor), Piper y sus voces, Docker y WSL. Las marcas pertenecen a sus dueños y se nombran solo para decir con
+licencia de su autor), Piper y sus voces, Docker, WSL, las platform-tools de Android (ADB, de Google) y scrcpy-server 5.0.1
+(Genymobile, Apache-2.0; se baja de su página de GitHub, se verifica su huella SHA-256 publicada y corre en el teléfono solo
+mientras se ve su pantalla). Las marcas pertenecen a sus dueños y se nombran solo para decir con
 qué funciona GÉNESIS; no hay vínculo ni respaldo de esas empresas.
 
 ## Recursos incluidos que no son paquetes
@@ -25,6 +27,9 @@ qué funciona GÉNESIS; no hay vínculo ni respaldo de esas empresas.
   **sin modificar** dentro del programa ([`genesis-desktop/src-tauri/navegador/`](genesis-desktop/src-tauri/navegador/LEEME.md)).
   Sus `LICENSE`, `NOTICE` y `ThirdPartyNotices.txt` viajan con ellos y se descomprimen en la PC junto al código. Usan el
   navegador que ya hay en el equipo (Microsoft Edge, Google Chrome o Chromium), que no se incluye.
+- **GÉNESIS Puente** (`genesis-puente.exe`, se baja aparte desde brakescode.com/Genesis/compartir, no viaja en el
+  instalador): programa propio de Brakescode hecho con `tungstenite` (MIT/Apache-2.0), `serde` y `serde_json`
+  (MIT/Apache-2.0), `rand` (MIT/Apache-2.0) y `windows-sys` (MIT/Apache-2.0, Microsoft).
 - **Caja del modo código**: QuickJS-ng (MIT; Fabrice Bellard, Charlie Gordon y los colaboradores de QuickJS-ng), compilado
   dentro del programa por el paquete `rquickjs` (MIT, en la lista de Rust de abajo). Corre el código que el agente escribe para
   los conectores, sin red ni acceso a archivos.
